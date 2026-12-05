@@ -1,0 +1,10 @@
+운영체제: 데비안 리눅스
+
+1. 중복 파일을 찾고 제거하기 위한 도구 jdupes 설치
+sudo apt update && sudo apt install -y jdupes
+
+2. 중복 파일 찾기 예:
+jdupes -r ~/Downloads ~/Documents
+
+3. 중복 파일 제거 예: ~/Downloads
+jdupes -r -dN ~/Downloads
