@@ -6,5 +6,8 @@ sudo apt update && sudo apt install -y jdupes
 2. 중복 파일 찾기 예:
 jdupes -r ~/Downloads ~/Documents
 
-3. 중복 파일 제거 예: ~/Downloads
+3. 중복 파일 목록 저장 예:
+jdupes -r ~/Downloads ~/Documents > dup_list.txt
+
+4. 중복 파일 제거 예: ~/Downloads
 jdupes -r -dN ~/Downloads
