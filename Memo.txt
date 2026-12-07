@@ -11,3 +11,4 @@ jdupes -r ~/Downloads ~/Documents > dup_list.txt
 
 4. 중복 파일 제거 예: ~/Downloads
 jdupes -r -dN ~/Downloads
+
