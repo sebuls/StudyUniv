@@ -1,0 +1,6 @@
+오래된 임시파일 제거하기
+예시: /tmp 디렉터리 30일 이상 된 파일 제거
+1. 파일 찾기
+find /tmp -type f -mtime +30
+2. 해당 파일 지우기
+find /tmp -type f -mtime +30
