@@ -1,0 +1,12 @@
+# google drive에 파일 관리하기
+
+# rclone 설치
+sudo apt update
+sudo apt install rclone
+rclone config
+
+# copy 로컬 디렉터리를 구글 드라이브의 backup 폴더로 복사 (삭제 반영 안 함)
+rclone copy ~/Documents/중요자료 gdrive:backup/중요자료 -P
+
+# sync 로컬과 완전히 동일하게 맞춤 (로컬에서 지운 파일은 드라이브에서도 삭제됨)
+rclone sync ~/문서/중요자료 gdrive:backup/중요자료 -P
